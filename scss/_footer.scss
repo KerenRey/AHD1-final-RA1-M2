@@ -1,0 +1,15 @@
+.footer{
+    padding: 25px 10%;
+    background-color: $color-primario;
+    border-top: 4px solid #e6bfd5;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-top: 80px;
+
+    p{
+        color: $color-texto;
+        font-size: 1rem;
+        letter-spacing: 1px;
+    }
+}

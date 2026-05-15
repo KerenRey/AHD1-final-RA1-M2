@@ -1,0 +1,50 @@
+.grid-proyectos{
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+
+    @include responsive(850px){
+        grid-template-columns: 1fr;
+    }
+    /* @include responsive(1024px){
+        grid-template-columns: repeat(2, 1fr);
+    } */
+}
+.card{
+    background-color: $color-acentuado;
+    border-radius: 15px;
+    box-shadow: 0 4px 8px rgb(53, 53, 53);
+    transition: 0.3s;
+
+    &:hover{
+        transform: translateY(-5px);
+    }
+    .card-body{
+        padding: 20px;
+    }
+    h3{
+        color: $title-color;
+    }
+    p{
+        color: $text-color;
+    }
+    a{
+        @include boton;
+
+        display: inline-block;
+        margin-top: 20px;
+    }
+}
+.tecnologias{
+    display: flex;
+    gap: 10px;
+    flex-wrap: wrap;
+
+    span{
+        background-color: $color-terciario;
+        padding: 5px 10px;
+        border-radius: 5px;
+        font-size: 12px;
+    }
+}
+

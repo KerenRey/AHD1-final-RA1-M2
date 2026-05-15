@@ -1,0 +1,35 @@
+.header{
+    background-color: $color-primario;
+
+    .navbar{
+        display: flex;
+        justify-content: space-evenly;
+        align-items: center;
+        padding: 20px;
+
+        .logo{
+            color: $color-texto;
+            font-family: $fuente-titulo;
+        }
+        .menu{
+            display: flex;
+            gap: 20px;
+            list-style: none;
+
+            a{
+                color: $color-texto;
+                text-decoration: none;
+                transition: 0.2s ease-in-out;
+            }
+            a:hover{
+                background-color: $color-secundario;
+                padding: 10px;
+                border-radius: 5px;
+                transform: scale(1.05);
+            }
+        }
+        .menu-btn{
+            display: none;
+        }
+    }
+}

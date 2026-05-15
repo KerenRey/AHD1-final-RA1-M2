@@ -1,0 +1,48 @@
+.contacto{
+    padding: 20px;
+    background-color: $color-texto;
+
+    h2{
+        font-size: 45px;
+        font-family: $fuente-titulo;
+        color: $color-primario;
+        margin-bottom: 40px;
+        text-align: center;
+    }
+
+    form{
+        max-width: 550px;
+        margin: auto;
+        display: flex;
+        flex-direction: column;
+        gap: 20px;
+        background-color: $color-acentuado;
+        padding: 40px;
+        border-radius: 25px;
+        box-shadow: 0 10px 20px rgba(0,0,0,0.15);
+
+        input,
+        textarea{
+            width: 100%;
+            padding: 15px;
+            border: none;
+            outline: none;
+            border-radius: 12px;
+            font-size: 1rem;
+            background-color: $color-texto;
+            color: $color-primario;
+            box-sizing: border-box;
+        }
+
+        textarea{
+            resize: none;
+            height: 150px;
+        }
+
+        button{
+           @include boton;
+           width: 200px;
+           align-self: center;
+        }
+    }
+}

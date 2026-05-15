@@ -1,0 +1,25 @@
+body{
+    height: 100%;
+    font-family: $fuente-texto;
+    margin: 0;
+    background-color: $color-secundario;
+
+    min-height: 100vh;
+
+    display: flex;
+    flex-direction: column;
+}
+.contenedor{
+    flex: 1; 
+    padding: 40px;
+}
+.titulo{
+    text-align: center;
+    margin-bottom: 30px;
+}
+img{
+    width: 100%;
+    display: block;
+    border-radius: 15px;
+    
+}
